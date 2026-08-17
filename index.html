@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub - JavaScript Practical</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="notification" class="notification">
+        Welcome to StudentHub!
+        <button onclick="closeNotification()">×</button>
+    </div>
+
+    <header>
+        <nav>
+            <h2>StudentHub</h2>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+
+            <ul id="menu">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#events">Events</a></li>
+                <li><a href="#faq">FAQ</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button id="themeBtn" onclick="toggleTheme()">🌙</button>
+        </nav>
+    </header>
+
+    <main>
+
+        <section id="home" class="hero">
+            <div>
+                <h1>Welcome to StudentHub</h1>
+                <p>Learn, participate and grow with your college community.</p>
+                <button onclick="openModal()">Join Now</button>
+            </div>
+        </section>
+
+        <section id="events">
+            <h2>Upcoming Events</h2>
+
+            <div class="slider">
+                <button class="slide-btn" onclick="prevSlide()">❮</button>
+
+                <div class="slide">
+                    <img id="slideImage"
+                         src="https://images.unsplash.com/photo-1523580846011-d3a5bc25702b?w=900"
+                         alt="College event">
+                    <h3 id="slideTitle">College Fest</h3>
+                    <p id="slideText">Join our annual college celebration.</p>
+                </div>
+
+                <button class="slide-btn" onclick="nextSlide()">❯</button>
+            </div>
+        </section>
+
+        <section id="faq">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="faq-item">
+                <button class="faq-question">What is StudentHub?</button>
+                <div class="faq-answer">
+                    <p>StudentHub is a platform for students to find events and activities.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">How can I join an event?</button>
+                <div class="faq-answer">
+                    <p>Select an event and click the Join Now button.</p>
+                </div>
+            </div>
+
+            <div class="faq-item">
+                <button class="faq-question">Is StudentHub free?</button>
+                <div class="faq-answer">
+                    <p>Yes, StudentHub is completely free for students.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <h2>Contact Us</h2>
+            <p>Email: studenthub@example.com</p>
+            <button onclick="showMessage()">Send Message</button>
+        </section>
+
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeModal()">×</span>
+            <h2>Join StudentHub</h2>
+            <p>Welcome! You can now participate in college events.</p>
+            <button onclick="closeModal()">Continue</button>
+        </div>
+    </div>
+
+    <footer>
+        <p>© 2026 StudentHub | JavaScript Practical 4</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
